@@ -797,3 +797,62 @@ html {
         width: 100%;
     }
 }
+/* Uporządkowany wygląd kart */
+
+.cards-container .card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-width: 0;
+    overflow: hidden;
+    background-color: #FFF1D0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(41, 37, 33, 0.12);
+}
+
+.cards-container .card img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.card-content {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    padding: 18px;
+}
+
+.card-content h3 {
+    margin: 0 0 12px;
+    color: #A62632;
+    font-size: 1.3rem;
+}
+
+.card-content p {
+    margin: 0 0 18px;
+    line-height: 1.7;
+    color: #494038;
+    flex-grow: 1;
+}
+
+.card-content button {
+    display: block;
+    width: 90%;
+    margin: auto auto 0;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    background-color: #A62632;
+    color: #fff;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.card-content button:hover {
+    background-color: #7e1c25;
+}

@@ -177,14 +177,72 @@ function App() {
                   onClose={() => setWybranaPotrawa(null)}
                 />
 
+                
                 <section id="ciekawostki">
                     <h2>Ciekawostki o Hiszpanii</h2>
-                    <ul>
-                        <li>Hiszpania słynie z tradycji flamenco.</li>
-                        <li>W Hiszpanii znajduje się wiele pięknych plaż.</li>
-                        <li>Paella pochodzi z regionu Walencji.</li>
-                    </ul>
+
+                    <p className="wstep-sekcji">
+                        Hiszpania to kraj pełen niezwykłych tradycji, różnorodnych
+                        krajobrazów i interesujących faktów.
+                    </p>
+
+                    <article className="ciekawostka">
+                        <h3>Różnorodność językowa</h3>
+                        <p>
+                            Oprócz hiszpańskiego, w wybranych regionach używa się
+                            także języków takich jak kataloński, galicyjski
+                            i baskijski.
+                        </p>
+                    </article>
+
+                    <article className="ciekawostka">
+                        <h3>Pomysł na nowy rok</h3>
+                        <p>
+                            W sylwestra wiele osób w Hiszpanii zjada 12 winogron
+                            wraz z kolejnymi uderzeniami zegara o północy.
+                            Każde winogrono symbolizuje szczęście w jednym
+                            z nadchodzących miesięcy.
+                        </p>
+                    </article>
+
+                    <article className="ciekawostka">
+                        <h3>Ojczyzna flamenco</h3>
+                        <p>
+                            Flamenco jest silnie związane z Andaluzją.
+                            Łączy śpiew, taniec, rytmiczne klaskanie
+                            i grę na gitarze.
+                        </p>
+                    </article>
+
+                    <article className="ciekawostka">
+                        <h3>Wyjątkowe wyspy</h3>
+                        <p>
+                            Do Hiszpanii należą między innymi Baleary na Morzu
+                            Śródziemnym oraz Wyspy Kanaryjskie na Oceanie Atlantyckim.
+                            Każdy z tych archipelagów ma inny krajobraz i klimat.
+                        </p>
+                    </article>
+
+                    <article className="ciekawostka">
+                        <h3>La Tomatina</h3>
+                        <p>
+                            W miejscowości Buñol organizowany jest festiwal
+                            La Tomatina, podczas którego uczestnicy biorą udział
+                            w słynnej zabawie polegającej na obrzucaniu się
+                            pomidorami.
+                        </p>
+                    </article>
+
+                    <article className="ciekawostka">
+                        <h3>Hiszpańska sjesta</h3>
+                        <p>
+                            Sjesta to tradycyjna przerwa w ciągu dnia, kojarzona
+                            z odpoczynkiem po południu. Jej popularność jest
+                            jednak różna w zależności od regionu i stylu życia.
+                        </p>
+                    </article>
                 </section>
+
                 <TravelCalculator />
             </main>
 

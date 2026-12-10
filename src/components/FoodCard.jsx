@@ -6,11 +6,13 @@ function FoodCard({ nazwa, opis, zdjecie, onShowRecipe }) {
                 src={import.meta.env.BASE_URL + "images/" + zdjecie}
                 alt={nazwa}
             />
-            <h3>{nazwa}</h3>
-            <p>{opis}</p>
-            <button type="button" onClick={onShowRecipe}>
-                Zobacz przepis
-            </button>
+            <div className="card-content">
+                <h3>{nazwa}</h3>
+                <p>{opis}</p>
+                <button type="button" onClick={onShowRecipe}>
+                    Zobacz przepis
+                </button>
+            </div>
         </article>
     );
 }

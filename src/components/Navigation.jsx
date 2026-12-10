@@ -9,7 +9,8 @@ function Navigation() {
         { nazwa: "Miasta", adres: "#miasta" },
         { nazwa: "Atrakcje", adres: "#atrakcje" },
         { nazwa: "Kuchnia", adres: "#kuchnia" },
-        { nazwa: "Ciekawostki", adres: "#ciekawostki" }
+        { nazwa: "Ciekawostki", adres: "#ciekawostki" },
+        { nazwa: "Kalkulator", adres: "#kalkulator" }
     ];
 
     return (

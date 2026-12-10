@@ -1,3 +1,4 @@
+
 function AttractionCard({ nazwa, opis, zdjecie }) {
     return (
         <article className="card">
@@ -5,8 +6,10 @@ function AttractionCard({ nazwa, opis, zdjecie }) {
                 src={import.meta.env.BASE_URL + "images/" + zdjecie}
                 alt={nazwa}
             />
-            <h3>{nazwa}</h3>
-            <p>{opis}</p>
+            <div className="card-content">
+                <h3>{nazwa}</h3>
+                <p>{opis}</p>
+            </div>
         </article>
     );
 }
