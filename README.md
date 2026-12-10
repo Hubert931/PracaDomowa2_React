@@ -18,3 +18,7 @@ Strona została przeniesiona do biblioteki React i rozbudowana o nowe funkcjonal
 - **Git i GitHub** 
 - **GitHub Actions** 
 - **GitHub Pages** 
+
+## Link do opublikowanej strony
+
+https://hubert931.github.io/PracaDomowa2_React/
