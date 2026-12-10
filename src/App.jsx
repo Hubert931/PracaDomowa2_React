@@ -9,6 +9,7 @@ import FoodCard from "./components/FoodCard";
 import Quiz from "./components/Quiz";
 import Footer from "./components/Footer";
 import "./App.css";
+import TravelCalculator from "./components/TravelCalculator";
 
 function App() {
     const [wybranaPotrawa, setWybranaPotrawa] = useState(null);
@@ -175,7 +176,7 @@ function App() {
                   przepis={wybranaPotrawa?.przepis}
                   onClose={() => setWybranaPotrawa(null)}
                 />
-                
+
                 <section id="ciekawostki">
                     <h2>Ciekawostki o Hiszpanii</h2>
                     <ul>
@@ -184,6 +185,7 @@ function App() {
                         <li>Paella pochodzi z regionu Walencji.</li>
                     </ul>
                 </section>
+                <TravelCalculator />
             </main>
 
             <Footer />

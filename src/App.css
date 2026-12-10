@@ -471,3 +471,143 @@ html {
         max-height: 85vh;
     }
 }
+
+/* Kalkulator kosztów podróży */
+
+.calculator-form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 25px;
+    background-color: #FFF1D0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(41, 37, 33, 0.12);
+}
+
+.calculator-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-weight: 600;
+    color: #494038;
+}
+
+.calculator-form input {
+    padding: 12px;
+    border: 1px solid #c9b99e;
+    border-radius: 8px;
+    font-size: 1rem;
+    background-color: #fff;
+    color: #292521;
+}
+
+.calculator-form input:focus {
+    outline: 2px solid #A62632;
+    border-color: #A62632;
+}
+
+.calculator-results {
+    margin-top: 25px;
+    padding: 25px;
+    background-color: #FFF1D0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(41, 37, 33, 0.12);
+}
+
+.calculator-results h3 {
+    color: #A62632;
+}
+
+.calculator-total {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #F2D49B;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.calculator-total p {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #A62632;
+    margin: 5px 0 20px;
+}
+
+@media (max-width: 600px) {
+    .calculator-form {
+        grid-template-columns: 1fr;
+        padding: 18px;
+    }
+
+    .calculator-results {
+        padding: 18px;
+    }
+}
+.calculator-reset {
+    display: block;
+    margin: 20px auto 0;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    background-color: #A62632;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.calculator-reset:hover {
+    background-color: #7e1c25;
+}
+/* Nowy, kompaktowy układ kalkulatora */
+
+.calculator-layout {
+    display: grid;
+    grid-template-columns: 1fr 0.8fr;
+    gap: 20px;
+    align-items: start;
+    margin-top: 20px;
+}
+
+.calculator-form {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 20px;
+    margin: 0;
+}
+
+.calculator-form label {
+    font-size: 0.95rem;
+}
+
+.calculator-form input {
+    padding: 9px 12px;
+}
+
+.calculator-results {
+    margin-top: 0;
+    padding: 20px;
+}
+
+.calculator-results h3 {
+    margin-top: 0;
+}
+
+.calculator-results p {
+    margin: 12px 0;
+}
+
+.calculator-total {
+    padding: 15px;
+}
+
+.calculator-total p {
+    font-size: 1.3rem;
+}
+
+@media (max-width: 768px) {
+    .calculator-layout {
+        grid-template-columns: 1fr;
+    }
+}
