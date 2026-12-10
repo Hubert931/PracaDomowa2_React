@@ -1,4 +1,5 @@
-function FoodCard({ nazwa, opis, zdjecie }) {
+
+function FoodCard({ nazwa, opis, zdjecie, onShowRecipe }) {
     return (
         <article className="card">
             <img
@@ -7,6 +8,9 @@ function FoodCard({ nazwa, opis, zdjecie }) {
             />
             <h3>{nazwa}</h3>
             <p>{opis}</p>
+            <button type="button" onClick={onShowRecipe}>
+                Zobacz przepis
+            </button>
         </article>
     );
 }

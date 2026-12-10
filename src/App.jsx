@@ -1,4 +1,6 @@
 
+import { useState } from "react";
+import RecipeModal from "./components/RecipeModal";
 import Header from "./components/Header";
 import Navigation from "./components/Navigation";
 import CityCard from "./components/CityCard";
@@ -6,8 +8,10 @@ import AttractionCard from "./components/AttractionCard";
 import FoodCard from "./components/FoodCard";
 import Quiz from "./components/Quiz";
 import Footer from "./components/Footer";
+import "./App.css";
 
 function App() {
+    const [wybranaPotrawa, setWybranaPotrawa] = useState(null);
     const miasta = [
         {
             nazwa: "Barcelona",
@@ -78,32 +82,40 @@ function App() {
         {
             nazwa: "Paella",
             opis: "Tradycyjne danie ryżowe z dodatkami, pochodzące z Walencji.",
-            zdjecie: "paella.jpg"
+            zdjecie: "paella.jpg",
+            przepis: "Ugotuj ryż z szafranem, dodaj warzywa, owoce morza lub kurczaka. Duś całość do miękkości."
         },
         {
             nazwa: "Tortilla española",
             opis: "Hiszpański omlet z ziemniakami i jajkami.",
-            zdjecie: "tortilla.jpg"
+            zdjecie: "tortilla.jpg",
+            przepis: "Obierz ziemniaki i pokrój je w cienkie plasterki. Podsmaż je z cebulą na oliwie, aż zmiękną. Roztrzep jajka, dodaj ziemniaki i cebulę, a następnie wymieszaj. Wlej całość na patelnię i smaż na małym ogniu. Gdy spód się zetnie, ostrożnie przewróć tortillę i usmaż z drugiej strony."
+
         },
         {
             nazwa: "Churros",
             opis: "Smażone ciasto podawane często z gorącą czekoladą.",
-            zdjecie: "churros.jpg"
+            zdjecie: "churros.jpg",
+            przepis: "Zagotuj wodę z masłem i solą. Zdejmij garnek z ognia, wsyp mąkę i energicznie wymieszaj. Po lekkim ostudzeniu dodaj jajka i wymieszaj na gładkie ciasto. Przełóż je do rękawa cukierniczego z gwiazdkową końcówką. Wyciskaj paski ciasta na rozgrzany olej i smaż na złoty kolor. Na koniec posyp cukrem z cynamonem."
+
         },
         {
             nazwa: "Patatas bravas",
             opis: "Smażone ziemniaki podawane z pikantnym sosem.",
-            zdjecie: "patatas.jpg"
+            zdjecie: "patatas.jpg",
+            przepis: "Obierz ziemniaki i pokrój je w kostkę. Wymieszaj z oliwą, solą i pieprzem, a następnie piecz w temperaturze 200°C przez około 30–40 minut, aż będą złociste. W międzyczasie podsmaż czosnek, dodaj paprykę i passatę pomidorową. Gotuj kilka minut, aż sos zgęstnieje. Podawaj ziemniaki polane pikantnym sosem."
         },
         {
             nazwa: "Gazpacho",
             opis: "Orzeźwiająca, chłodna zupa pomidorowa.",
-            zdjecie: "gazpacho.jpg"
+            zdjecie: "gazpacho.jpg",
+            przepis: "Umyj pomidory, ogórka i paprykę. Pokrój warzywa na mniejsze kawałki. Dodaj cebulę, czosnek, oliwę, ocet, sól i pieprz. Zmiksuj wszystkie składniki na gładką masę. Wstaw zupę do lodówki na kilka godzin. Podawaj schłodzoną."
         },
         {
             nazwa: "Pulpo a la gallega",
             opis: "Ośmiornica przygotowywana po galicyjsku.",
-            zdjecie: "pulpo.jpg"
+            zdjecie: "pulpo.jpg",
+            przepis: "Ugotuj ośmiornicę w osolonej wodzie z liściem laurowym, aż będzie miękka. Ugotuj ziemniaki w osobnym garnku. Pokrój ośmiornicę na kawałki, a ziemniaki w plastry. Ułóż je na talerzu, skrop oliwą z oliwek, posyp słodką papryką i gruboziarnistą solą. Podawaj na ciepło."
         }
     ];
 
@@ -147,12 +159,23 @@ function App() {
                 <section id="kuchnia">
                     <h2>Hiszpańska kuchnia</h2>
                     <div className="cards-container">
-                        {potrawy.map((potrawa) => (
-                            <FoodCard key={potrawa.nazwa} {...potrawa} />
-                        ))}
+                      {potrawy.map((potrawa) => (
+                        <FoodCard
+                          key={potrawa.nazwa}
+                          {...potrawa}
+                          onShowRecipe={() => setWybranaPotrawa(potrawa)}
+                        />
+                      ))}
                     </div>
                 </section>
 
+                <RecipeModal
+                  otwarty={wybranaPotrawa !== null}
+                  potrawa={wybranaPotrawa?.nazwa}
+                  przepis={wybranaPotrawa?.przepis}
+                  onClose={() => setWybranaPotrawa(null)}
+                />
+                
                 <section id="ciekawostki">
                     <h2>Ciekawostki o Hiszpanii</h2>
                     <ul>

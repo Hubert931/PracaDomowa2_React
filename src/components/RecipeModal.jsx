@@ -4,10 +4,13 @@ function RecipeModal({ otwarty, potrawa, przepis, onClose }) {
     }
 
     return (
-        <div className="recipe-modal">
-            <div className="recipe-modal-content">
+        <div className="okno-przepisu" onClick={onClose}>
+            <div
+                className="zawartosc-przepisu"
+                onClick={(e) => e.stopPropagation()}
+            >
                 <button
-                    className="close-modal"
+                    id="zamknij-przepis"
                     type="button"
                     onClick={onClose}
                     aria-label="Zamknij przepis"
